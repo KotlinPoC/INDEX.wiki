@@ -1,0 +1,4 @@
+This code is used in the android course, each topic has one or more repositories to illustrate android concepts.
+
+* https://github.com/KotlinPoC/topic02-simple-views
+* https://github.com/KotlinPoC/topic03-activity-lifecycle-state
