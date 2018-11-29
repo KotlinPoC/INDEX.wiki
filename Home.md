@@ -6,10 +6,10 @@ This organisation contains repos to do with converting the current Android cours
 
 It appears that the Framework calls and components remain very similar to those for Java but the Kotlin language fundamentals will have to be taught as part of the course.
 
+There is a repository that illustrates basic [Kotlin language](kotlin-language) concepts
+
 There is a series of [calculator](calculator-repos) apps that are used to illustrate android app starting concepts then gradually use more of the UI concepts.
 
 Some code is used as starter code for [lab exercises](lab-starter-code).
-
-There is a repository that illustrates basic [Kotlin language](kotlin-language) concepts
 
 The bulk of the code illustrates [android topics](android-topics) and concepts.
