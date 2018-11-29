@@ -2,3 +2,4 @@ This code is used in the android course, each topic has one or more repositories
 
 * https://github.com/KotlinPoC/topic02-simple-views
 * https://github.com/KotlinPoC/topic03-activity-lifecycle-state
+* https://github.com/KotlinPoC/topic04-shared-preferences
