@@ -1,5 +1,9 @@
 Welcome to the INDEX wiki!
 
+TODO  run the linter w android against all Kotlin code (it's in the sdk tools directory)
+TODO  complete the language basics course & slide desks  
+TODO  complete converting the code samples & maybe make them better
+
 This repository is here to document the other repositories in the organisation.
 
 This organisation contains repos to do with converting the current Android course [2018](https://gitlab.com/Android518-2018) from using Java to using Kotlin. 
